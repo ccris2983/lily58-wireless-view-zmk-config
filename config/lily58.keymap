@@ -224,11 +224,21 @@
 
         layer_13 {
             bindings = <
-&kp ESC           &trans  &trans  &trans  &trans    &trans                          &trans  &trans  &trans  &trans  &trans  &trans
+&kp ESC           &kp N0  &kp N1  &kp N2  &kp N3    &kp N4                          &trans  &trans  &trans  &trans  &trans  &trans
 &kp Q             &kp W   &kp F   &kp P   &kp B     &trans                          &trans  &trans  &trans  &trans  &trans  &trans
-&kp LEFT_CONTROL  &kp R   &kp S   &kp T   &kp G     &trans                          &trans  &trans  &trans  &trans  &trans  &trans
+&sk LEFT_CONTROL  &kp A   &kp R   &kp S   &kp T     &kp G                           &trans  &trans  &trans  &trans  &trans  &trans
 &kp Z             &kp X   &kp C   &kp D   &kp V     &trans     &trans       &trans  &trans  &trans  &trans  &trans  &trans  &trans
-                                  &mo 12  &kp LALT  &kp SPACE  &kp MINUS    &trans  &trans  &trans  &trans
+                                  &mo 14  &kp LALT  &kp SPACE  &kp MINUS    &trans  &trans  &trans  &trans
+            >;
+        };
+
+        layer_14 {
+            bindings = <
+&trans  &trans  &trans     &trans    &trans   &trans                    &trans  &trans  &trans  &trans  &trans  &trans
+&kp Y   &kp U   &kp L      &kp J     &kp N5   &trans                    &trans  &trans  &trans  &trans  &trans  &trans
+&kp O   &kp I   &kp E      &kp N     &kp M    &trans                    &trans  &trans  &trans  &trans  &trans  &trans
+&kp K   &kp H   &kp COMMA  &kp SEMI  &kp DOT  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans  &trans
+                           &trans    &trans   &trans  &trans    &trans  &trans  &trans  &trans
             >;
         };
     };
