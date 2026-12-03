@@ -224,11 +224,11 @@
 
         layer_13 {
             bindings = <
-&kp ESC           &kp N0  &kp N1  &kp N2  &kp N3    &kp N4                          &trans  &trans  &trans  &trans  &trans  &trans
-&kp Q             &kp W   &kp F   &kp P   &kp B     &trans                          &trans  &trans  &trans  &trans  &trans  &trans
-&sk LEFT_CONTROL  &kp A   &kp R   &kp S   &kp T     &kp G                           &trans  &trans  &trans  &trans  &trans  &trans
-&kp Z             &kp X   &kp C   &kp D   &kp V     &trans     &trans       &trans  &trans  &trans  &trans  &trans  &trans  &trans
-                                  &mo 14  &kp LALT  &kp SPACE  &kp MINUS    &trans  &trans  &trans  &trans
+&kp ESC  &kp N0  &kp N1  &kp N2  &kp N3    &kp N4                                 &trans  &trans  &trans  &trans  &trans  &trans
+&kp Q    &kp W   &kp F   &kp P   &kp B     &trans                                 &trans  &trans  &trans  &trans  &trans  &trans
+&kp A    &kp R   &kp S   &kp T   &kp G     &trans                                 &trans  &trans  &trans  &trans  &trans  &trans
+&kp Z    &kp X   &kp C   &kp D   &kp V     &trans     &trans              &trans  &trans  &trans  &trans  &trans  &trans  &trans
+                         &mo 14  &kp LALT  &kp SPACE  &kp LEFT_CONTROL    &trans  &trans  &trans  &trans
             >;
         };
 
