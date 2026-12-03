@@ -221,5 +221,15 @@
                                              &trans        &trans        &trans  &trans    &trans  &trans  &trans  &trans
             >;
         };
+
+        layer_13 {
+            bindings = <
+&kp ESC  &trans  &trans  &trans  &trans    &trans                          &trans  &trans  &trans  &trans  &trans  &trans
+&kp Q    &kp W   &kp F   &kp P   &kp B     &trans                          &trans  &trans  &trans  &trans  &trans  &trans
+&kp A    &kp R   &kp S   &kp T   &kp G     &trans                          &trans  &trans  &trans  &trans  &trans  &trans
+&kp Z    &kp X   &kp C   &kp D   &kp V     &trans     &trans       &trans  &trans  &trans  &trans  &trans  &trans  &trans
+                         &mo 12  &kp LALT  &kp SPACE  &kp MINUS    &trans  &trans  &trans  &trans
+            >;
+        };
     };
 };
