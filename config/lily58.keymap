@@ -67,7 +67,7 @@
 
             display-name = "Base";
             bindings = <
-&kp ESC  &none  &none  &none  &none      &tog 6                     &tog 11  &none      &none  &none      &none          &none
+&kp ESC  &none  &none  &none  &none      &tog 6                     &tog 11  &tog 13    &none  &none      &none          &none
 &kp Q    &kp W  &kp F  &kp P  &kp B      &none                      &none    &kp J      &kp L  &kp U      &kp Y          &kp ESCAPE
 &kp A    &kp R  &kp S  &kp T  &kp G      &none                      &none    &kp M      &kp N  &kp E      &kp I          &kp O
 &kp Z    &kp X  &kp C  &kp D  &kp V      &none   &none     &none    &none    &kp K      &kp H  &kp COMMA  &kp SEMICOLON  &kp PERIOD
