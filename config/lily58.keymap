@@ -67,7 +67,7 @@
 
             display-name = "Base";
             bindings = <
-&kp ESC  &none  &none  &none  &none      &tog 8                    &none  &none      &none  &none      &none          &kp DELETE
+&kp ESC  &none  &none  &none  &tog 10    &tog 8                    &none  &none      &none  &none      &none          &kp DELETE
 &kp Q    &kp W  &kp F  &kp P  &kp B      &none                     &none  &kp J      &kp L  &kp U      &kp Y          &kp ESCAPE
 &kp A    &kp R  &kp S  &kp T  &kp G      &none                     &none  &kp M      &kp N  &kp E      &kp I          &kp O
 &kp Z    &kp X  &kp C  &kp D  &kp V      &none   &tog 6    &tog 7  &none  &kp K      &kp H  &kp COMMA  &kp SEMICOLON  &kp PERIOD
@@ -189,6 +189,16 @@
 &kp O   &kp I   &kp E   &kp N   &kp M   &trans                    &trans  &trans  &trans  &trans  &trans  &trans
 &kp N4  &kp N5  &kp N6  &kp N7  &kp N8  &kp N9  &trans    &trans  &trans  &trans  &trans  &trans  &trans  &trans
                         &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans
+            >;
+        };
+
+        normal {
+            bindings = <
+&trans     &kp N1  &kp N2  &kp N3  &kp N4    &trans                          &trans  &trans  &trans  &trans  &trans  &trans
+&kp TAB    &kp Q   &kp W   &kp E   &kp R     &kp T                           &trans  &kp Y   &kp U   &kp I   &kp O   &kp P
+&kp LSHFT  &kp A   &kp S   &kp D   &kp F     &kp G                           &trans  &kp J   &kp H   &kp J   &kp K   &kp L
+&kp LCTRL  &kp Z   &kp X   &kp C   &kp V     &trans     &trans       &trans  &trans  &trans  &trans  &kp B   &kp N   &kp M
+                           &kp N0  &kp LALT  &kp SPACE  &kp LCTRL    &trans  &trans  &trans  &trans
             >;
         };
     };
