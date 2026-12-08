@@ -50,7 +50,7 @@
         game {
             bindings = <&kp Y>;
             key-positions = <13 14>;
-            layers = <6 13>;
+            layers = <8>;
         };
     };
 
@@ -67,11 +67,11 @@
 
             display-name = "Base";
             bindings = <
-&kp ESC  &none  &none  &none  &none      &tog 6                     &tog 11  &tog 13    &none  &none      &none          &none
-&kp Q    &kp W  &kp F  &kp P  &kp B      &none                      &none    &kp J      &kp L  &kp U      &kp Y          &kp ESCAPE
-&kp A    &kp R  &kp S  &kp T  &kp G      &none                      &none    &kp M      &kp N  &kp E      &kp I          &kp O
-&kp Z    &kp X  &kp C  &kp D  &kp V      &none   &none     &none    &none    &kp K      &kp H  &kp COMMA  &kp SEMICOLON  &kp PERIOD
-                       &mo 1  &kp SPACE  &mo 2   &tog 9    &tog 10  &mo 3    &kp ENTER  &mo 4
+&kp ESC  &none  &none  &none  &none      &tog 8                    &none  &none      &none  &none      &none          &kp DELETE
+&kp Q    &kp W  &kp F  &kp P  &kp B      &none                     &none  &kp J      &kp L  &kp U      &kp Y          &kp ESCAPE
+&kp A    &kp R  &kp S  &kp T  &kp G      &none                     &none  &kp M      &kp N  &kp E      &kp I          &kp O
+&kp Z    &kp X  &kp C  &kp D  &kp V      &none   &tog 6    &tog 7  &none  &kp K      &kp H  &kp COMMA  &kp SEMICOLON  &kp PERIOD
+                       &mo 1  &kp SPACE  &mo 2   &trans    &trans  &mo 3  &kp ENTER  &mo 4
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
@@ -123,7 +123,7 @@
 &trans  &trans         &trans        &trans       &trans         &trans                       &trans  &trans             &trans         &trans            &trans             &trans
 &trans  &kp PAGE_DOWN  &kp UP_ARROW  &kp PAGE_UP  &kp END        &trans                       &trans  &trans             &kp LG(W)      &kp LC(LS(TAB))   &kp LC(TAB)        &trans
 &trans  &kp LEFT       &kp DOWN      &kp RIGHT    &kp HOME       &trans                       &trans  &mt LS(TAB) TAB    &sk RSHFT      &sk LCTRL         &sk RIGHT_COMMAND  &sk RIGHT_ALT
-&trans  &trans         &trans        &trans       &trans         &trans     &trans    &trans  &trans  &kp LC(LG(ENTER))  &kp LC(LA(R))  &kp LC(LG(LEFT))  &kp LC(LG(RIGHT))  &trans
+&trans  &trans         &trans        &trans       &trans         &trans     &trans    &trans  &trans  &kp LC(LG(ENTER))  &kp LC(LA(R))  &kp LC(LG(LEFT))  &kp LC(LG(RIGHT))  &kp LC(LG(ENTER))
                                      &mo 4        &kp BACKSPACE  &kp LC(D)  &trans    &trans  &trans  &trans             &trans
             >;
 
@@ -152,36 +152,6 @@
             >;
         };
 
-        LoL {
-            bindings = <
-&kp ESCAPE  &trans  &trans  &trans  &trans  &trans                                 &trans  &trans  &trans  &trans  &trans  &trans
-&kp Q       &kp W   &kp F   &kp P   &kp B   &trans                                 &trans  &trans  &trans  &trans  &trans  &trans
-&kp A       &kp R   &kp S   &kp T   &kp G   &trans                                 &trans  &trans  &trans  &trans  &trans  &trans
-&kp Z       &kp X   &kp C   &kp D   &kp V   &trans     &trans              &trans  &trans  &trans  &trans  &trans  &trans  &trans
-                            &mo 8   &mo 7   &mkp RCLK  &kp LEFT_CONTROL    &trans  &trans  &trans  &trans
-            >;
-        };
-
-        LoL-Num {
-            bindings = <
-&trans  &trans  &trans  &trans        &trans  &trans                    &trans  &trans  &trans  &trans  &trans  &trans
-&kp N1  &kp N2  &kp N3  &kp NUMBER_4  &trans  &trans                    &trans  &trans  &trans  &trans  &trans  &trans
-&kp N5  &kp N6  &kp N7  &kp N8        &trans  &trans                    &trans  &trans  &trans  &trans  &trans  &trans
-&kp N9  &kp N0  &trans  &trans        &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans  &trans
-                        &trans        &trans  &trans  &trans    &trans  &trans  &trans  &trans
-            >;
-        };
-
-        LoL-Keys {
-            bindings = <
-&trans                &trans    &trans     &trans  &trans  &trans                    &trans  &trans  &trans  &trans  &trans  &trans
-&kp NON_US_BACKSLASH  &kp Y     &kp U      &kp L   &kp J   &trans                    &trans  &trans  &trans  &trans  &trans  &trans
-&kp O                 &kp I     &kp E      &kp N   &kp M   &trans                    &trans  &trans  &trans  &trans  &trans  &trans
-&kp DOT               &kp SEMI  &kp COMMA  &kp H   &kp K   &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans  &trans
-                                           &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans
-            >;
-        };
-
         Left-Mouse-Keys {
             bindings = <
 &trans          &trans          &trans          &trans           &trans     &trans                       &trans  &trans  &trans  &trans  &trans  &trans
@@ -202,43 +172,23 @@
             >;
         };
 
-        layer_11 {
+        LoL {
             bindings = <
-&trans            &kp T  &kp Y  &kp U   &kp I         &trans                          &trans  &trans  &trans  &trans  &trans  &trans
-&kp TAB           &kp Q  &kp W  &kp E   &kp R         &trans                          &trans  &trans  &trans  &trans  &trans  &trans
-&kp LEFT_SHIFT    &kp A  &kp S  &kp D   &kp F         &trans                          &trans  &trans  &trans  &trans  &trans  &trans
-&sk LEFT_CONTROL  &kp Z  &kp X  &kp C   &kp V         &trans     &trans       &trans  &trans  &trans  &trans  &trans  &trans  &trans
-                                &mo 12  &sk LEFT_ALT  &kp SPACE  &kp MINUS    &none   &trans  &trans  &trans
-            >;
-        };
-
-        layer_12 {
-            bindings = <
-&trans           &trans        &trans        &trans        &trans        &trans                    &trans  &trans  &trans  &trans  &trans  &trans
-&kp N5           &kp NUMBER_6  &kp N7        &kp N8        &kp N9        &trans                    &trans  &trans  &trans  &trans  &trans  &trans
-&kp N0           &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp NUMBER_4  &trans                    &trans  &trans  &trans  &trans  &trans  &trans
-&kp EXCLAMATION  &kp AT_SIGN   &kp HASH      &kp DOLLAR    &kp PERCENT   &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans  &trans
-                                             &trans        &trans        &trans  &trans    &trans  &trans  &trans  &trans
-            >;
-        };
-
-        layer_13 {
-            bindings = <
-&kp ESC  &kp N0  &kp N1  &kp N2  &kp N3    &kp N4                                 &trans  &trans  &trans  &trans  &trans  &trans
+&kp ESC  &kp N0  &kp N1  &kp N2  &kp N3    &trans                                 &trans  &trans  &trans  &trans  &trans  &trans
 &kp Q    &kp W   &kp F   &kp P   &kp B     &trans                                 &trans  &trans  &trans  &trans  &trans  &trans
 &kp A    &kp R   &kp S   &kp T   &kp G     &trans                                 &trans  &trans  &trans  &trans  &trans  &trans
 &kp Z    &kp X   &kp C   &kp D   &kp V     &trans     &trans              &trans  &trans  &trans  &trans  &trans  &trans  &trans
-                         &mo 14  &kp LALT  &kp SPACE  &kp LEFT_CONTROL    &trans  &trans  &trans  &trans
+                         &mo 9   &kp LALT  &kp SPACE  &kp LEFT_CONTROL    &trans  &trans  &trans  &trans
             >;
         };
 
-        layer_14 {
+        LoL2 {
             bindings = <
-&trans  &trans  &trans     &trans    &trans   &trans                    &trans  &trans  &trans  &trans  &trans  &trans
-&kp Y   &kp U   &kp L      &kp J     &kp N5   &trans                    &trans  &trans  &trans  &trans  &trans  &trans
-&kp O   &kp I   &kp E      &kp N     &kp M    &trans                    &trans  &trans  &trans  &trans  &trans  &trans
-&kp K   &kp H   &kp COMMA  &kp SEMI  &kp DOT  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans  &trans
-                           &trans    &trans   &trans  &trans    &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans  &trans  &trans  &trans
+&kp U   &kp L   &kp J   &kp K   &kp H   &trans                    &trans  &trans  &trans  &trans  &trans  &trans
+&kp O   &kp I   &kp E   &kp N   &kp M   &trans                    &trans  &trans  &trans  &trans  &trans  &trans
+&kp N4  &kp N5  &kp N6  &kp N7  &kp N8  &kp N9  &trans    &trans  &trans  &trans  &trans  &trans  &trans  &trans
+                        &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans
             >;
         };
     };
